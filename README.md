@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ece Çevik</h1>
 <h3 align="center">
-3rd Year Computer Engineering Student from Türkiye 🇹🇷 <br/>
+4rd Year Computer Engineering Student from Türkiye 🇹🇷 <br/>
 Interested in game development and computer vision
 </h3>
 
